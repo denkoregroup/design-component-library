@@ -8,6 +8,7 @@ import { CopyInstallCommand } from "@/components/copy-install-command";
 import HeroSplit from "@/registry/new-york/blocks/hero-01/hero-01";
 import HeroCentered from "@/registry/new-york/blocks/hero-02/hero-02";
 import HeroAsymmetric from "@/registry/new-york/blocks/hero-03/hero-03";
+import HeroBetweenShows from "@/components/previews/hero-04-preview";
 import FeaturesGrid from "@/registry/new-york/blocks/features-grid-01/features-grid-01";
 import FeaturesAlternating from "@/registry/new-york/blocks/features-alternating-01/features-alternating-01";
 import FeaturesBento from "@/registry/new-york/blocks/features-bento-01/features-bento-01";
@@ -36,6 +37,7 @@ const PREVIEWS: Record<string, React.ComponentType> = {
   "hero-01": HeroSplit,
   "hero-02": HeroCentered,
   "hero-03": HeroAsymmetric,
+  "hero-04": HeroBetweenShows,
   "features-grid-01": FeaturesGrid,
   "features-alternating-01": FeaturesAlternating,
   "features-bento-01": FeaturesBento,
@@ -63,7 +65,7 @@ const PREVIEWS: Record<string, React.ComponentType> = {
 
 // Category -> ordered block names, matching the original Velocity Blocks grouping.
 const CATEGORIES: { name: string; blocks: string[] }[] = [
-  { name: "Heroes", blocks: ["hero-01", "hero-02", "hero-03"] },
+  { name: "Heroes", blocks: ["hero-01", "hero-02", "hero-03", "hero-04"] },
   { name: "Features", blocks: ["features-grid-01", "features-alternating-01", "features-bento-01"] },
   { name: "CTAs", blocks: ["cta-email-01", "cta-split-01", "cta-minimal-01"] },
   { name: "Pricing", blocks: ["pricing-01", "pricing-02", "pricing-03"] },

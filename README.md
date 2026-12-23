@@ -48,6 +48,7 @@ These output inline-style HTML prototypes, not registry-ready code. Once a desig
 ```
 pnpm install
 pnpm run registry:build   # generates public/r/*.json from registry.json
+pnpm test                 # component tests
 pnpm dev
 ```
 

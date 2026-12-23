@@ -40,6 +40,18 @@
       ]
     },
     {
+      "name": "hero-04",
+      "type": "registry:block",
+      "title": "Between Shows Hero",
+      "description": "Gallery-wall hero for when no show is announced. Photos, text and links come in as props; one frame swaps at a time.",
+      "files": [
+        {
+          "path": "registry/new-york/blocks/hero-04/hero-04.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "features-grid-01",
       "type": "registry:block",
       "title": "Icon Grid Features",
